@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events Page</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #240046;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    .navbar {
+      background: #0a001a;
+    }
+    .hero {
+      padding: 80px 0;
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('your-banner.jpg') center/cover no-repeat;
+      text-align: center;
+      color: white;
+    }
+    .event-card {
+      background: #3b0066;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform .3s;
+    }
+    .event-card:hover {
+      transform: translateY(-8px);
+    }
+    .event-card img {
+      height: 180px;
+      object-fit: cover;
+    }
+    footer {
+      background: #0a001a;
+      color: #ccc;
+      padding: 30px 0;
+      text-align: center;
+    }
+  </style>
+    <link rel="stylesheet" href="/styles/haderFooter.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="site-header"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Events</h1>
+      <p class="lead">Explore our latest events and activities</p>
+    </div>
+  </section>
+
+  <!-- Events Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        
+        <!-- Event Card -->
+        <div class="col-md-4">
+          <div class="card event-card">
+            <img src="https://www.n-coe.in/sites/default/files/2025-08/LinkedIn_Live_Alert_Securing_the_Supply_Chain-04_1_2_optimized_500.png" class="card-img-top" alt="Event 1">
+            <div class="card-body">
+              <h5 class="card-title">Event Title 1</h5>
+              <p class="card-text">Short description of the event goes here...</p>
+              <a href="#" class="btn btn-light btn-sm">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card -->
+        <div class="col-md-4">
+          <div class="card event-card">
+            <img src="https://www.n-coe.in/sites/default/files/2025-06/ISAP_Event.jpg" class="card-img-top" alt="Event 2">
+            <div class="card-body">
+              <h5 class="card-title">Event Title 2</h5>
+              <p class="card-text">Short description of the event goes here...</p>
+              <a href="#" class="btn btn-light btn-sm">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card -->
+        <div class="col-md-4">
+          <div class="card event-card">
+            <img src="https://www.n-coe.in/sites/default/files/2025-04/NCoE%20Privacy%20Post%20220425%20Option%201_0.png" class="card-img-top" alt="Event 3">
+            <div class="card-body">
+              <h5 class="card-title">Event Title 3</h5>
+              <p class="card-text">Short description of the event goes here...</p>
+              <a href="#" class="btn btn-light btn-sm">Know More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="site-footer"></div>
+
+  <script src="./js/include.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

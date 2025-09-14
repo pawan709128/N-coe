@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | N-CoE</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #240046;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    .navbar {
+      background: #0a001a;
+    }
+    .hero {
+      padding: 60px 0;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)), url('banner.jpg') center/cover no-repeat;
+    }
+    .hero h1 {
+      font-weight: bold;
+    }
+    .report-card {
+      background: #fff;
+      color: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .report-card:hover {
+      transform: translateY(-8px);
+    }
+    .report-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .cta-section {
+      background: #1a0033;
+      padding: 60px 0;
+      text-align: center;
+    }
+    footer {
+      background: #0a001a;
+      color: #ccc;
+      padding: 40px 0;
+    }
+  </style>
+    <link rel="stylesheet" href="/styles/haderFooter.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+ <div id="site-header"></div>
+
+  <!-- Hero Section -->
+  <section class="hero text-white">
+    <div class="container">
+      <h1 class="display-5">Reports</h1>
+      <p>National CoE Reports</p>
+    </div>
+  </section>
+
+  <!-- Reports Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        
+        <!-- Report Card -->
+        <div class="col-md-6">
+          <div class="card report-card">
+            <img src="https://www.n-coe.in/sites/default/files/2025-04/NCoEChronicles_April25_0.png" class="card-img-top" alt="Report 1">
+            <div class="card-body">
+              <h5 class="card-title">Report Title 1</h5>
+              <p class="card-text">Short description of the report goes here. It can include highlights, findings, or summary.</p>
+              <a href="#" class="btn btn-dark btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Report Card -->
+        <div class="col-md-6">
+          <div class="card report-card">
+            <img src="https://www.n-coe.in/sites/default/files/2025-07/Newsletter_7Ed.png" class="card-img-top" alt="Report 2">
+            <div class="card-body">
+              <h5 class="card-title">Report Title 2</h5>
+              <p class="card-text">Short description of the report goes here. It can include highlights, findings, or summary.</p>
+              <a href="#" class="btn btn-dark btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat more cards as needed -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Get Your Startup Incubated With National CoE</h2>
+      <p class="lead">Transform your innovative idea into reality with our incubation programs and expert mentorship.</p>
+      <a href="#" class="btn btn-warning btn-lg">Apply Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="site-footer"></div>
+
+  <script src="./js/include.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

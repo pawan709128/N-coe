@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incubated Startups - National CoE</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #120028;
+      color: #fff;
+    }
+    header {
+      background: #0a001a;
+      padding: 15px 0;
+    }
+    header .navbar-nav .nav-link {
+      color: #fff !important;
+      margin: 0 12px;
+      font-weight: 500;
+    }
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #1d003a, #120028);
+      color: #fff;
+    }
+    .filter-box {
+      background: #1d0042;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+    .startup-card {
+      background: #22004f;
+      border-radius: 12px;
+      padding: 20px;
+      min-height: 260px;
+    }
+    .startup-card h5 {
+      color: #ffcc00;
+    }
+    .benefits .card {
+      background: #1d0042;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      height: 100%;
+    }
+    .reports img {
+      border-radius: 12px;
+      width: 100%;
+    }
+    .cta-section {
+      background: rgba(0,0,0,0.5) url('https://via.placeholder.com/1920x400') center/cover no-repeat;
+      padding: 80px 20px;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .cta-section::before {
+      content: "";
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.6);
+      border-radius: inherit;
+    }
+    .cta-section .content {
+      position: relative;
+      z-index: 2;
+    }
+    footer {
+      background: #0a001a;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer a {
+      color: #bbb;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+    .benefits {
+  background: #4b0082; /* Dark purple background */
+}
+
+.benefits .card {
+  background: #32005f; 
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefits .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.benefits .icon {
+  font-size: 2rem;
+  color: #fff;
+}
+
+  </style>
+  <link rel="stylesheet" href="/styles/haderFooter.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="site-header"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 class="fw-bold">INCUBATED STARTUPS</h1>
+    <p>Home / Incubated Startups</p>
+  </section>
+
+  <!-- Filters -->
+  <section class="container py-5">
+    <div class="row filter-box">
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Filter by Name</label>
+        <input type="text" class="form-control" placeholder="Enter startup name">
+      </div>
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Filter by Category</label>
+        <select class="form-select">
+          <option selected>Select an Option</option>
+          <option>Cloud Security</option>
+          <option>Network Security</option>
+          <option>Data Security</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- Startup Cards -->
+  <section class="container">
+    <h2 class="section-title mb-4">Incubated Startups</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="startup-card">
+          <h5>Wi-Jungle</h5>
+          <p><b>Solution:</b> Unified Cyber Security Platform...</p>
+          <p><b>State:</b> Rajasthan</p>
+          <p><b>Category:</b> Network Security</p>
+          <a href="#" class="text-warning">View Details →</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="startup-card">
+          <h5>Securweave</h5>
+          <p><b>Solution:</b> Deep tech cyber security venture...</p>
+          <p><b>State:</b> Telangana</p>
+          <p><b>Category:</b> Hardware Security</p>
+          <a href="#" class="text-warning">View Details →</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="startup-card">
+          <h5>Seqrite</h5>
+          <p><b>Solution:</b> Cutting-edge enterprise cyber security...</p>
+          <p><b>State:</b> Maharashtra</p>
+          <p><b>Category:</b> Data Security</p>
+          <a href="#" class="text-warning">View Details →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <nav class="mt-4">
+      <ul class="pagination justify-content-center">
+        <li class="page-item"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">...</a></li>
+        <li class="page-item"><a class="page-link" href="#">18</a></li>
+      </ul>
+    </nav>
+  </section>
+
+  <!-- Benefits -->
+  <section class="container py-5 benefits text-white">
+  <h2 class="text-center mb-5"><strong>National CoE Incubation Benefits</strong></h2>
+  <div class="row g-4 justify-content-center">
+    
+    <div class="col-md-4 col-lg-2">
+      <div class="card h-100 text-center p-4">
+        <div class="icon mb-3"><i class="bi bi-gear"></i></div>
+        <p>Technology Research Lab</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2">
+      <div class="card h-100 text-center p-4">
+        <div class="icon mb-3"><i class="bi bi-clipboard-check"></i></div>
+        <p>Piloting & Testing</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2">
+      <div class="card h-100 text-center p-4">
+        <div class="icon mb-3"><i class="bi bi-mortarboard"></i></div>
+        <p>Academic Connect</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2">
+      <div class="card h-100 text-center p-4">
+        <div class="icon mb-3"><i class="bi bi-mortarboard-fill"></i></div>
+        <p>Extended benefits from DSCI's initiative</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2">
+      <div class="card h-100 text-center p-4">
+        <div class="icon mb-3"><i class="bi bi-rocket-takeoff"></i></div>
+        <p>Cover of NASSCOM's 10000 start-ups</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2">
+      <div class="card h-100 text-center p-4">
+        <div class="icon mb-3"><i class="bi bi-easel2"></i></div>
+        <p>Specially crafted startup launch pack</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Reports -->
+  <section class="container py-5 reports">
+    <h2 class="text-center mb-4">NCoE Reports</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img src="https://via.placeholder.com/400x250" alt="">
+        <h6 class="mt-2">Artificial General Intelligence</h6>
+        <p>Exploring cognitive systems...</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://via.placeholder.com/400x250" alt="">
+        <h6 class="mt-2">SERI Research Papers</h6>
+        <p>Cybersecurity Technology Development...</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://via.placeholder.com/400x250" alt="">
+        <h6 class="mt-2">SERI 2021 Proceedings</h6>
+        <p>Collection of research papers...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="content">
+      <h2 class="fw-bold">Get Your Startup Incubated With National CoE</h2>
+      <p>Join our curated program to scale cybersecurity innovation.</p>
+      <a href="#" class="btn btn-warning">Apply Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="site-footer"></div>
+
+  <script src="./js/include.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
